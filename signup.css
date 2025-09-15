@@ -1,0 +1,114 @@
+ @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Roboto", sans-serif;
+        }
+
+        .div {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 700px;
+            height: 800px;
+            background-color: white;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 40px;
+        }
+        #answer{
+            color: red;
+        }
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 70px;
+            width: 100%;
+            background-color: white;
+            padding: 20px;
+            position: fixed;
+            top: 0;
+            left: 0;
+        }
+
+        nav img {
+            width: 90px;
+        }
+
+        .right {
+            display: flex;
+            align-items: center;
+            padding-left: 20px;
+            gap: 5px;
+        }
+
+        main button {
+            width: 250px;
+            height: 40px;
+            border-radius: 20px;
+            border: none;
+            font-family: "Roboto", sans-serif;
+        }
+        .one {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .name {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .name1,
+        .name2,
+        .email,
+        .password,
+        .country {
+            text-align: start;
+        }
+
+        .name1 input,
+        .name2 input {
+            width: 250px;
+            height: 40px;
+            border-radius: 10px;
+            border: 1px solid grey;
+            padding: 10px;
+        }
+
+        .email input,
+        .password input,
+        .country input {
+            width: 520px;
+            height: 40px;
+            border-radius: 10px;
+            border: 1px solid grey;
+            padding: 10px;
+        }
+        .checkbox1, .checkbox2{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+         input:focus-within {
+            outline-style: none;
+        }
+        .btn{
+            color: white;
+            background-color: green;
+            width: 150px;
+            padding: 10px;
+            border-radius: 5px;
+            border: none;
+        }
+        .down{
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            align-items: center;
+        }

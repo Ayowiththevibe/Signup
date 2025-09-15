@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="signup.css">
+</head>
+
+<body>
+    <main>
+        <nav>
+            <img src="upwork@logotyp.us.png" alt="">
+            <div class="right">
+                <p>Looking for work?</p>
+                <a href="" style="color: green;">Apply as talent</a>
+            </div>
+        </nav>
+        <center>
+            <div class="div">
+                <h1 style="font-size: 35px;">Sign up to hire talent</h1>
+                <div class="one">
+                    <button style="border: 1px solid black; background-color: white;">Continue with Apple</button>
+                    <button style="background-color: blue; color: white;">Continue with Google</button>
+                </div>
+                <p>or</p>
+                <div class="name">
+                    <div class="name1">
+                        <label for="firstname">First name</label><br>
+                        <input type="text" name="firstname" id="firstname"><br>
+                    </div>
+                    <div class="name2">
+                        <label for="Lastname">Last name</label><br>
+                        <input type="text" name="Lastname" id="lastname">
+                    </div>
+                </div>
+                <div class="email">
+                    <label for="workemailaddress">Work email address</label><br>
+                    <input type="text" name="workemailaddress" id="workemailaddress"><br>
+                </div>
+                <div class="password">
+                    <label for="Password">Password</label><br>
+                    <input type="text" placeholder="Password(8 or more characters)" id="Password"><br>
+                </div>
+                <div class="country">
+                    <label for="country">Country</label><br>
+                    <input type="text" name="country" id="country"><br>
+                </div>
+                <div class="checkbox1">
+                    <p id="answer"></p>
+                </div>
+                <div class="checkbox2">
+                    <input type="checkbox" name="" id="">
+                    <p style="width: 463px; text-align: start;">Yes, I understand and agree to the <a href="">Upwork
+                            Terms of Service,</a> including the <a href="">User Agreement</a> and <a href="">Privacy
+                            Policy</a></p>
+                </div>
+                <div class="down">
+                    <button onclick="createaccount()" class="btn">Create my account</button>
+                    <p>Already have an account? <a href="login.html" style="color: green;">Login here</a></p>
+                </div>
+            </div>
+        </center>
+    </main>
+</body>
+
+</html>
+<script>
+    function createaccount() {
+       let firstName = document.getElementById("firstname").value
+       let Answer = document.getElementById("answer")
+       let lastName = document.getElementById('lastname').value
+       let workEmailAddress = document.getElementById('workemailaddress').value
+       let passWord = document.getElementById('Password').value
+       let country = document.getElementById('country').value
+
+
+    if (!firstName || !lastName || !workEmailAddress || !passWord || !country) {
+        alert('please input all fields');
+        console.log('please input fields');
+        let message = 'please input all fields'
+        Answer.innerHTML = message
+    } else  {
+        console.log("Acccount created successfully");
+        alert('Account created successfully')
+    }  
+    }
+    
+</script>
